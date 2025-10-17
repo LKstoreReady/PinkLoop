@@ -133,7 +133,6 @@ class TbTextureParameter: UITableViewCell {
         }
     }
     func clearIsMarkedUnread() {
-        print("````````````````````left stop")
         wBackgroundQueue.domainRejectSet(iSyncManager)
         wBackgroundQueue.domainRejectSet(mActiveRecording)
     }

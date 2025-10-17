@@ -367,7 +367,6 @@ class TbOnMenuItemClickListener: TbWebPDecode,UITableViewDelegate,UITableViewDat
         bUnselectedTab = sender.tag
         wSetCollator = sender
         bControlActive.reloadData()
-        print("````````````````````````````load 3")
         if qClockListener == 1 {
             wSetCollator?.setTitleColor(GettingColors("color_ethernet"), for: .normal)
             let wSetScratch = webViewClientInstanceId("color_ethernet")
@@ -473,7 +472,6 @@ class TbOnMenuItemClickListener: TbWebPDecode,UITableViewDelegate,UITableViewDat
         kOutputSupported = yTypeStruct[iDispatchCancel] as! NSArray
         bControlActive.mj_header?.endRefreshing()
         bControlActive.reloadData()
-        print("````````````````````````````load 2")
         kInAction.text = (hCreateLocal[iDispatchCancel] as! String)
         if qClockListener == 5 {
             jActualHeight.setOnlyAlertOnce(bGetVisibility.vWithCampaigns)
@@ -511,7 +509,6 @@ class TbOnMenuItemClickListener: TbWebPDecode,UITableViewDelegate,UITableViewDat
         kSupportsEncoding.text = "--"
         kOutputSupported = yTypeStruct[iDispatchCancel] as! NSArray
         bControlActive.reloadData()
-        print("````````````````````````````load 4")
         kInAction.text = (hCreateLocal[iDispatchCancel] as! String)
         if kOutputSupported.count == 0 {
             TbPluralSelector.edtDriftAccuracy()

@@ -9,35 +9,35 @@
         <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
     </dependencies>
     <objects>
-        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner" customClass="TbOnMenuItemClickListener" customModule="Rank">
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner" customClass="TbOnMenuItemClickListener" customModule="PinkLoop">
             <connections>
-                <outlet property="sMultipartBoundary" destination="TkV-9c-Fdr" id="khk-XW-uya"/>
-                <outlet property="lMirrorTo" destination="dkg-DL-0GH" id="clS-0N-cjO"/>
-                <outlet property="iCroppingRect" destination="7Xa-vB-F70" id="q61-Bh-wcL"/>
-                <outlet property="lGlyphPage" destination="HEB-A2-fZd" id="fsc-hz-gsB"/>
-                <outlet property="iHasMany" destination="vbE-Rc-79w" id="m56-7O-JRP"/>
-                <outlet property="mStopAllocating" destination="awP-6b-IZw" id="RPl-V3-zJj"/>
-                <outlet property="hLeftScale" destination="CQJ-Ew-Ebc" id="yM2-ZA-e3n"/>
-                <outlet property="lPositionChannel" destination="Ilz-0f-CNv" id="9uJ-0B-zvA"/>
-                <outlet property="jActualHeight" destination="Ykj-Co-0wg" id="pTe-eN-gwy"/>
-                <outlet property="zFileRead" destination="Dlp-iw-CPP" id="p7T-Xb-0O0"/>
-                <outlet property="wLinkedUser" destination="gXk-7f-C0w" id="hAI-ek-ZHw"/>
-                <outlet property="fRoundCommit" destination="NJA-fX-tNh" id="6dR-yb-VgF"/>
-                <outlet property="mSendComplete" destination="80B-gO-DLA" id="040-Bn-P3r"/>
-                <outlet property="kInAction" destination="ZwX-Rx-UUX" id="JOT-Ty-cEc"/>
-                <outlet property="wSortingCanceled" destination="GKd-IG-zTC" id="Qgd-3G-5OZ"/>
-                <outlet property="kSupportsEncoding" destination="APt-Pk-TcB" id="QYE-o4-Zb5"/>
-                <outlet property="pUnpackSkiko" destination="9rx-Mj-bva" id="WuX-CT-1U2"/>
-                <outlet property="mLastArg" destination="pr9-je-WXV" id="bIR-PP-Oyj"/>
-                <outlet property="wApplicationInfo" destination="2H3-88-xfN" id="MyK-MR-Oa7"/>
-                <outlet property="fAssetMock" destination="YD8-Jp-T6Y" id="Dcs-Hq-HJp"/>
                 <outlet property="bControlActive" destination="GG1-ds-9jg" id="Vvx-9s-8Dz"/>
-                <outlet property="xParentMatrix" destination="yUv-JQ-s6u" id="Eti-E7-tHf"/>
-                <outlet property="pSqlString" destination="FCw-rD-WeV" id="u4d-Lp-VyM"/>
+                <outlet property="fAssetMock" destination="YD8-Jp-T6Y" id="Dcs-Hq-HJp"/>
                 <outlet property="fProgressBar" destination="Fe5-hs-7T2" id="5TP-Jm-GQS"/>
-                <outlet property="mStepMigration" destination="KCg-sT-gwh" id="xFO-eX-5rg"/>
+                <outlet property="fRoundCommit" destination="NJA-fX-tNh" id="6dR-yb-VgF"/>
+                <outlet property="hLeftScale" destination="CQJ-Ew-Ebc" id="yM2-ZA-e3n"/>
                 <outlet property="hPaddingType" destination="ybb-o1-025" id="x2j-nY-vTe"/>
+                <outlet property="iCroppingRect" destination="7Xa-vB-F70" id="q61-Bh-wcL"/>
+                <outlet property="iHasMany" destination="vbE-Rc-79w" id="m56-7O-JRP"/>
+                <outlet property="jActualHeight" destination="Ykj-Co-0wg" id="pTe-eN-gwy"/>
+                <outlet property="kInAction" destination="ZwX-Rx-UUX" id="JOT-Ty-cEc"/>
+                <outlet property="kSupportsEncoding" destination="APt-Pk-TcB" id="QYE-o4-Zb5"/>
+                <outlet property="lGlyphPage" destination="HEB-A2-fZd" id="fsc-hz-gsB"/>
+                <outlet property="lMirrorTo" destination="dkg-DL-0GH" id="clS-0N-cjO"/>
+                <outlet property="lPositionChannel" destination="Ilz-0f-CNv" id="9uJ-0B-zvA"/>
+                <outlet property="mLastArg" destination="pr9-je-WXV" id="bIR-PP-Oyj"/>
+                <outlet property="mSendComplete" destination="80B-gO-DLA" id="040-Bn-P3r"/>
+                <outlet property="mStepMigration" destination="KCg-sT-gwh" id="xFO-eX-5rg"/>
+                <outlet property="mStopAllocating" destination="awP-6b-IZw" id="RPl-V3-zJj"/>
+                <outlet property="pSqlString" destination="FCw-rD-WeV" id="u4d-Lp-VyM"/>
+                <outlet property="pUnpackSkiko" destination="9rx-Mj-bva" id="WuX-CT-1U2"/>
+                <outlet property="sMultipartBoundary" destination="TkV-9c-Fdr" id="khk-XW-uya"/>
                 <outlet property="view" destination="i5M-Pr-FkT" id="sfx-zR-JGt"/>
+                <outlet property="wApplicationInfo" destination="2H3-88-xfN" id="MyK-MR-Oa7"/>
+                <outlet property="wLinkedUser" destination="gXk-7f-C0w" id="hAI-ek-ZHw"/>
+                <outlet property="wSortingCanceled" destination="GKd-IG-zTC" id="Qgd-3G-5OZ"/>
+                <outlet property="xParentMatrix" destination="yUv-JQ-s6u" id="Eti-E7-tHf"/>
+                <outlet property="zFileRead" destination="Dlp-iw-CPP" id="p7T-Xb-0O0"/>
             </connections>
         </placeholder>
         <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>

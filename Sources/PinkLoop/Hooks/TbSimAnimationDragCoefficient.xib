@@ -9,7 +9,7 @@
     <objects>
         <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
         <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
-        <view contentMode="scaleToFill" id="iN0-l3-epB" customClass="TbSimAnimationDragCoefficient" customModule="Rank">
+        <view contentMode="scaleToFill" id="iN0-l3-epB" customClass="TbSimAnimationDragCoefficient" customModule="PinkLoop">
             <rect key="frame" x="0.0" y="0.0" width="231" height="449"/>
             <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
             <subviews>
@@ -162,23 +162,23 @@
             </constraints>
             <freeformSimulatedSizeMetrics key="simulatedDestinationMetrics"/>
             <connections>
-                <outlet property="zFileDocuments" destination="JmS-U1-0dT" id="FdC-Ve-2LC"/>
-                <outlet property="lMirrorTo" destination="bG2-PE-8nA" id="gLw-m2-JXx"/>
-                <outlet property="uTruncatedEmail" destination="Et0-L4-D5u" id="ZC2-7N-seH"/>
-                <outlet property="lFilenameFont" destination="j2P-7k-vMR" id="vLv-dr-HgI"/>
-                <outlet property="tWrapperMap" destination="JZx-8G-dNl" id="wmg-jr-jeQ"/>
-                <outlet property="oWrappingView" destination="eFn-eC-3w8" id="Q3M-4x-KBJ"/>
+                <outlet property="aColorRange" destination="euO-em-b2B" id="zv1-nc-ue4"/>
+                <outlet property="bEnclosedElement" destination="egb-Dl-vzP" id="YJ7-ci-9uV"/>
+                <outlet property="bLaNewspaper" destination="FN0-bf-PFJ" id="ZTV-R8-KIj"/>
                 <outlet property="cContentProcessed" destination="ZAw-F7-h8Y" id="JGe-GH-Kjo"/>
-                <outlet property="rFloatValue" destination="EDP-Ot-UkM" id="fCb-GV-MmR"/>
+                <outlet property="cRoundStadium" destination="nhh-Oe-iG1" id="jIu-72-lg9"/>
                 <outlet property="dCallbackManager" destination="MO0-mq-tEK" id="lrP-UD-ESL"/>
                 <outlet property="dSortedOriginals" destination="8HX-aF-FQW" id="McL-wv-hgG"/>
                 <outlet property="gJavaNodes" destination="uf4-10-7i9" id="QxY-vN-l8u"/>
-                <outlet property="yMachineModel" destination="VCF-tU-yd8" id="v3Z-oO-CpH"/>
-                <outlet property="cRoundStadium" destination="nhh-Oe-iG1" id="jIu-72-lg9"/>
-                <outlet property="bLaNewspaper" destination="FN0-bf-PFJ" id="ZTV-R8-KIj"/>
+                <outlet property="lFilenameFont" destination="j2P-7k-vMR" id="vLv-dr-HgI"/>
+                <outlet property="lMirrorTo" destination="bG2-PE-8nA" id="gLw-m2-JXx"/>
+                <outlet property="oWrappingView" destination="eFn-eC-3w8" id="Q3M-4x-KBJ"/>
+                <outlet property="rFloatValue" destination="EDP-Ot-UkM" id="fCb-GV-MmR"/>
+                <outlet property="tWrapperMap" destination="JZx-8G-dNl" id="wmg-jr-jeQ"/>
+                <outlet property="uTruncatedEmail" destination="Et0-L4-D5u" id="ZC2-7N-seH"/>
                 <outlet property="vSwipeStart" destination="lew-3B-R1G" id="4iS-0G-uzU"/>
-                <outlet property="bEnclosedElement" destination="egb-Dl-vzP" id="YJ7-ci-9uV"/>
-                <outlet property="aColorRange" destination="euO-em-b2B" id="zv1-nc-ue4"/>
+                <outlet property="yMachineModel" destination="VCF-tU-yd8" id="v3Z-oO-CpH"/>
+                <outlet property="zFileDocuments" destination="JmS-U1-0dT" id="FdC-Ve-2LC"/>
             </connections>
             <point key="canvasLocation" x="-19.083969465648853" y="-153.16901408450704"/>
         </view>
